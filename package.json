@@ -1,0 +1,6 @@
+{
+  "name": "schemalint-example",
+  "private": true,
+  "scripts": { "lint": "schemalint" },
+  "devDependencies": { "schemalint": "2.3.3" }
+}
